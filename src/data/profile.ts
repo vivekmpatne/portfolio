@@ -39,7 +39,7 @@ export const profile = {
     github:      { username: "vivekmpatne",  url: "https://github.com/vivekmpatne" },
 
     linkedin:    { username: "vivekpatnem",  url: "https://www.linkedin.com/in/vivekpatnem/" },
-    leetcode:    { username: "showyourid",    url: "https://leetcode.com/u/showyourid/" },
+    leetcode:    { username: "showyourid",    url: "https://leetcode.com/u/NaSeDiSA/" },
     codeforces:  { username: "vivekpatnem",  url: "https://codeforces.com/profile/vivekpatnem" },
     codechef:    { username: "vivekpatnem",  url: "https://www.codechef.com/users/vivekpatnem" },
     gfg:         { username: "vivekpcom8",   url: "https://www.geeksforgeeks.org/user/vivekpcom8" },
