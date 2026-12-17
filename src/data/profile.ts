@@ -30,7 +30,7 @@ export const profile = {
   ],
   // Legacy handles — kept for backwards compat with LiveStats
   handles: {
-    leetcode: "showyourid",
+    leetcode: "NaSeDiSA",
     codeforces: "vivekpatnem",
     github: "vivekmpatne",
   },
