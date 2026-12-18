@@ -9,8 +9,9 @@ const sections = [
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
   { id: "experience", label: "Experience" },
-  { id: "achievements", label: "Coding Profiles" },
-  { id: "consistency", label: "Consistency" },
+  // Temporarily hidden; restore alongside the components in src/routes/index.tsx.
+  // { id: "achievements", label: "Coding Profiles" },
+  // { id: "consistency", label: "Consistency" },
   { id: "contact", label: "Contact" },
 ];
 

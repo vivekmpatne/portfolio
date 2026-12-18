@@ -5,7 +5,9 @@ import { BrandMark } from "./BrandMark";
 
 const navigation = [
   ["About", "#about"], ["Toolkit", "#skills"], ["Projects", "#projects"],
-  ["Activity", "#activity"], ["Contact", "#contact"],
+  // Temporarily hidden alongside Coding Profiles and Consistency.
+  // ["Activity", "#activity"],
+  ["Contact", "#contact"],
 ] as const;
 const socials = [["GitHub", links.github], ["LinkedIn", links.linkedin], ["LeetCode", links.leetcode]] as const;
 

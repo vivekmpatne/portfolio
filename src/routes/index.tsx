@@ -5,8 +5,9 @@ import { About } from "@/components/portfolio/About";
 import { Skills } from "@/components/portfolio/Skills";
 import { Projects } from "@/components/portfolio/Projects";
 import { Experience } from "@/components/portfolio/Experience";
-import { Achievements } from "@/components/portfolio/Achievements";
-import { Consistency } from "@/components/portfolio/Consistency";
+// Temporarily hidden; uncomment these imports and the matching JSX to restore.
+// import { Achievements } from "@/components/portfolio/Achievements";
+// import { Consistency } from "@/components/portfolio/Consistency";
 import { Contact } from "@/components/portfolio/Contact";
 import { Footer } from "@/components/portfolio/Footer";
 import { BackToTop } from "@/components/portfolio/BackToTop";
@@ -84,8 +85,11 @@ function Index() {
           <Skills />
           <Projects />
           <Experience />
+          {/* Temporarily hidden: Coding Profiles and the entire Consistency dashboard.
+              Uncomment these components and their imports, then restore Nav entries.
           <Achievements />
           <Consistency />
+          */}
           <Contact />
         </main>
         <Footer />
