@@ -16,27 +16,28 @@ export type Database = {
     Tables: {
       activity_cache: {
         Row: {
-          calendar: Json
+          calendar: NonNullable<Json>
           fetched_at: string
-          meta: Json
+          meta: NonNullable<Json>
           platform: string
           updated_at: string
           username: string
           year: number
         }
+        ComputedFields: never
         Insert: {
-          calendar?: Json
+          calendar?: NonNullable<Json>
           fetched_at?: string
-          meta?: Json
+          meta?: NonNullable<Json>
           platform: string
           updated_at?: string
           username: string
           year: number
         }
         Update: {
-          calendar?: Json
+          calendar?: NonNullable<Json>
           fetched_at?: string
-          meta?: Json
+          meta?: NonNullable<Json>
           platform?: string
           updated_at?: string
           username?: string
